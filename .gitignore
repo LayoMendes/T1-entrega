@@ -1,0 +1,13 @@
+## .NET / Visual Studio / Rider / VS Code
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.swp
+TestResults/
+publish/
+appsettings.*.local.json

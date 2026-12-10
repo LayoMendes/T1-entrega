@@ -1,0 +1,31 @@
+@model AnimalViewModel
+
+<div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+<div class="mb-3">
+    <label asp-for="Nome" class="form-label"></label>
+    <input asp-for="Nome" class="form-control" />
+    <span asp-validation-for="Nome" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="Especie" class="form-label"></label>
+    <input asp-for="Especie" class="form-control" placeholder="Cão, Gato, Ave..." />
+    <span asp-validation-for="Especie" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="DataNascimento" class="form-label"></label>
+    <input asp-for="DataNascimento" type="date" asp-format="{0:yyyy-MM-dd}" class="form-control" />
+    <span asp-validation-for="DataNascimento" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="Peso" class="form-label"></label>
+    <input asp-for="Peso" class="form-control" placeholder="Ex.: 12,50" />
+    <span asp-validation-for="Peso" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="TutorId" class="form-label"></label>
+    <select asp-for="TutorId" asp-items="Model.Tutores" class="form-select">
+        <option value="">-- Selecione o tutor --</option>
+    </select>
+    <span asp-validation-for="TutorId" class="text-danger"></span>
+</div>
